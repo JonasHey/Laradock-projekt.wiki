@@ -1,1 +1,0 @@
-![Use Case Diagram](diagrams/Kennzeichenprojekt Use Case Diagramm.png)
