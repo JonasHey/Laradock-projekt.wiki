@@ -2,7 +2,7 @@
 
 ## Use Case Diagramm
 
-![Use Case Diagramm](diagrams/Kennzeichenprojekt%20Use%20Case%20Diagramm.png)
+[[diagrams/Kennzeichenprojekt Use Case Diagramm.png|Use Case Diagramm]]
 
 ## Aktivitätsdiagramm
 
