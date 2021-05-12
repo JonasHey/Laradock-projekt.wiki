@@ -10,4 +10,4 @@
 
 ## Sequenzdiagramm
 
-![Sequenzdiagramm]
+[[diagrams/Kennzeichenprojekt Sequenzdiagramm.png|Sequenzdiagramm]]
