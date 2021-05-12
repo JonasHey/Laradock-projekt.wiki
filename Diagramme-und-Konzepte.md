@@ -9,3 +9,5 @@
 ## Sequenzdiagramm
 
 [[diagrams/Kennzeichenprojekt Sequenzdiagramm.png|Sequenzdiagramm]]
+
+## Klassendiagramm
