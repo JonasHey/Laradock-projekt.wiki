@@ -7,6 +7,7 @@
 ## Aktivitätsdiagramm
 
 [[diagrams/Kennzeichenprojekt Aktivitätsdiagramm.png|Aktivitätsdiagramm]]
+
 ## Sequenzdiagramm
 
 ![Sequenzdiagramm]
