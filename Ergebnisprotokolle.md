@@ -16,16 +16,21 @@
 ## 3. Meeting 08.05.2021
 
 <ul>
-<li>Funktion zum abrufen der Kreise etc. programmiert </li>
-<li>Showroute und dazugehörige Controllerfunktion erstellt</li>
-<li>Linkzeugs</li>
-<li>Exportzeugs</li>
+<li>Eingabefunktion implementiert </li>
+<li>Anzeige implementiert</li>
 </ul>
 
 ## 4. Meeting 11.05.2021
 
 <ul>
-<li>Frontendzeugs</li>
-<li>Tests</li>
-<li>Benutzerdokumentation</li>
+<li>Exportfunktion implementiert</li>
+<li>Funktion zum Erstellen von Wikipedia und Google Links implementiert</li>
+</ul>
+
+## 5. Meeting 13.05.2021
+
+<ul>
+<li>Frontend implementiert</li>
+<li>Test durchgeführt</li>
+<li>Dokumentation geschrieben</li>
 </ul>
