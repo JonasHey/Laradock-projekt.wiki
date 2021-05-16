@@ -10,6 +10,6 @@
 
 [[diagrams/Kennzeichenprojekt Sequenzdiagramm.png|Sequenzdiagramm]]
 
-## Klassendiagramm
+## Klassendiagramm (Simplifiziert)
 
 [[diagrams/Kennzeichenprojekt Klassendiagramm.png|Klassendiagramm]]
