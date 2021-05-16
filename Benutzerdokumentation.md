@@ -15,3 +15,20 @@ Auf der Startseite finden Sie drei Suchfelder, hier können Sie nach dem Untersc
 ## Exportfunktion
 
 Auf der Informationsseite sind unten drei Knöpfe für die verschiedenen Dateitypen zu finden. Klicken Sie auf einen der Knöpfe um den aktuellen Eintrag zu exportieren.
+
+[[screenshots/Exportfunktion.png|Exportfunktion]]
+
+## Favoritenfunktion
+
+Auf der Informationsseite kann ein Eintrag zur Favoritenliste hinzugefügt werden. 
+
+[[screenshots/Favorit hinzufuegen.png|Favorit adden]]
+
+Diese können Sie auf der Startseite finden.
+
+[[screenshots/Favoritenliste.png|Favoritenliste]]
+## Notizfunktion
+
+Auf der Informationsseite kann man zu dem Eintrag mehrere Notizen verfassen. Diese können auch mit einem Klick entfernt werden.
+
+[[screenshots/Notizfunktion.png|Notizfunktion]]
