@@ -1,3 +1,9 @@
+#Inhalt
+- [Suchfunktion](#suchfunktion)
+- [Exportfunktion](#exportfunktion)
+- [Favoritenfunktion](#favoritenfunktion)
+- [Notizfunktion](#notizfunktion)
+
 ## Suchfunktion
 
 Auf der Startseite finden Sie drei Suchfelder, hier können Sie nach dem Unterscheidungszeichen, dem Bundesland oder der Kreisstadt suchen.
