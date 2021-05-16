@@ -1,4 +1,4 @@
-#Inhalt
+# Inhalt
 - [Suchfunktion](#suchfunktion)
 - [Exportfunktion](#exportfunktion)
 - [Favoritenfunktion](#favoritenfunktion)
