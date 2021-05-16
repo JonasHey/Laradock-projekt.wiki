@@ -31,6 +31,7 @@
 
 <ul>
 <li>Frontend implementiert</li>
+<li>Einzelaufgaben erledigt</li>
 <li>Test durchgeführt</li>
 <li>Dokumentation geschrieben</li>
 </ul>
