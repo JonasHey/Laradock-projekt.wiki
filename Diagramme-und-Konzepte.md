@@ -11,3 +11,5 @@
 [[diagrams/Kennzeichenprojekt Sequenzdiagramm.png|Sequenzdiagramm]]
 
 ## Klassendiagramm
+
+[[diagrams/Kennzeichenprojekt Klassendiagramm.png|Klassendiagramm]]
